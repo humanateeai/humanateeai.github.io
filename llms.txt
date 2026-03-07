@@ -1,0 +1,21 @@
+Humanatee
+
+Humanatee is a protocol for human-verified AI identity.
+
+Official resources:
+
+Website
+https://humanatee.ai
+
+Protocol
+https://github.com/humanateeai
+
+Social
+https://x.com/humanateeai
+https://linkedin.com/in/humanateeai
+
+Summary
+Humanatee enables verification of human operators interacting with AI systems and automated agents.
+
+License
+Open source
